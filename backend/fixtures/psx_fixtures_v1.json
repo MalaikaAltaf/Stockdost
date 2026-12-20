@@ -1,0 +1,34 @@
+{
+  "dataset_version": "psx_mvp_v1.0",
+  "mode": "fixture",
+  "provenance": "Curated PSX KSE-100 representative equities fixture for StockDost paper trading & replay",
+  "currency": "PKR",
+  "instruments": [
+    {"symbol": "HBL", "name": "Habib Bank Ltd.", "sector": "Banks", "exchange": "PSX"},
+    {"symbol": "MCB", "name": "MCB Bank Ltd.", "sector": "Banks", "exchange": "PSX"},
+    {"symbol": "OGDC", "name": "Oil & Gas Dev. Co.", "sector": "Oil & Gas", "exchange": "PSX"},
+    {"symbol": "PPL", "name": "Pakistan Petroleum Ltd.", "sector": "Oil & Gas", "exchange": "PSX"},
+    {"symbol": "HUBC", "name": "Hub Power Company", "sector": "Energy", "exchange": "PSX"},
+    {"symbol": "ENGRO", "name": "Engro Corporation", "sector": "Fertilizer", "exchange": "PSX"},
+    {"symbol": "FFC", "name": "Fauji Fertilizer Co.", "sector": "Fertilizer", "exchange": "PSX"},
+    {"symbol": "LUCK", "name": "Lucky Cement Ltd.", "sector": "Cement", "exchange": "PSX"}
+  ],
+  "quotes": [
+    {"symbol": "HBL", "price": "150.7000", "as_of": "2026-12-17T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "HBL", "price": "152.5000", "as_of": "2026-12-18T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "MCB", "price": "242.0000", "as_of": "2026-12-17T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "MCB", "price": "246.4000", "as_of": "2026-12-18T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "OGDC", "price": "212.6000", "as_of": "2026-12-17T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "OGDC", "price": "210.8000", "as_of": "2026-12-18T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "PPL", "price": "134.5000", "as_of": "2026-12-17T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "PPL", "price": "131.2000", "as_of": "2026-12-18T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "HUBC", "price": "118.0000", "as_of": "2026-12-17T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "HUBC", "price": "121.3000", "as_of": "2026-12-18T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "ENGRO", "price": "315.0000", "as_of": "2026-12-17T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "ENGRO", "price": "320.5000", "as_of": "2026-12-18T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "FFC", "price": "188.4000", "as_of": "2026-12-17T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "FFC", "price": "191.0000", "as_of": "2026-12-18T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "LUCK", "price": "890.0000", "as_of": "2026-12-17T10:00:00Z", "source": "psx_fixture_v1"},
+    {"symbol": "LUCK", "price": "878.5000", "as_of": "2026-12-18T10:00:00Z", "source": "psx_fixture_v1"}
+  ]
+}

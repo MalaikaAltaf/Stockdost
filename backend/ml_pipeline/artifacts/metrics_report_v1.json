@@ -1,0 +1,105 @@
+{
+  "model_version": "behavioral_lgbm_v1",
+  "dataset_rows": 12000,
+  "positive_rate": 0.2928,
+  "temporal_cv_5fold_mean": {
+    "lightgbm": {
+      "roc_auc": 0.8599,
+      "pr_auc": 0.7801,
+      "f1": 0.6712,
+      "brier_score": 0.1254
+    },
+    "logistic_regression_baseline": {
+      "roc_auc": 0.8629,
+      "pr_auc": 0.7861,
+      "f1": 0.6769,
+      "brier_score": 0.1236
+    },
+    "srs_rule_baseline": {
+      "roc_auc": 0.8134,
+      "pr_auc": 0.6914,
+      "f1": 0.4986,
+      "brier_score": 0.1552
+    }
+  },
+  "future_holdout_20pct": {
+    "lightgbm": {
+      "roc_auc": 0.8611,
+      "pr_auc": 0.772,
+      "f1": 0.656,
+      "precision": 0.7738,
+      "recall": 0.5693,
+      "brier_score": 0.1234,
+      "confusion_matrix": {
+        "tn": 1601,
+        "fp": 114,
+        "fn": 295,
+        "tp": 390
+      }
+    },
+    "logistic_regression_baseline": {
+      "roc_auc": 0.8571,
+      "pr_auc": 0.7713,
+      "f1": 0.6628,
+      "precision": 0.7663,
+      "recall": 0.5839,
+      "brier_score": 0.1237,
+      "confusion_matrix": {
+        "tn": 1593,
+        "fp": 122,
+        "fn": 285,
+        "tp": 400
+      }
+    },
+    "srs_rule_baseline": {
+      "roc_auc": 0.8044,
+      "pr_auc": 0.6759,
+      "f1": 0.4825,
+      "precision": 0.7675,
+      "recall": 0.3518,
+      "brier_score": 0.1539,
+      "confusion_matrix": {
+        "tn": 1642,
+        "fp": 73,
+        "fn": 444,
+        "tp": 241
+      }
+    }
+  },
+  "single_inference_plus_shap_ms": 7.54,
+  "top_global_shap_features": [
+    {
+      "feature": "drawdown_1d_pct",
+      "mean_abs_shap": 0.6413
+    },
+    {
+      "feature": "explicit_fear_intent",
+      "mean_abs_shap": 0.3036
+    },
+    {
+      "feature": "sell_concentration_ratio",
+      "mean_abs_shap": 0.2325
+    },
+    {
+      "feature": "drawdown_velocity",
+      "mean_abs_shap": 0.2245
+    },
+    {
+      "feature": "confirmed_fear_count_30d",
+      "mean_abs_shap": 0.1941
+    },
+    {
+      "feature": "news_sentiment_score",
+      "mean_abs_shap": 0.1935
+    },
+    {
+      "feature": "drawdown_5d_pct",
+      "mean_abs_shap": 0.1889
+    },
+    {
+      "feature": "risk_tolerance_ordinal",
+      "mean_abs_shap": 0.1725
+    }
+  ],
+  "artifact_path": "C:\\Users\\USER\\Desktop\\Stockdost\\backend\\ml_pipeline\\artifacts\\behavioral_lgbm_v1.joblib"
+}

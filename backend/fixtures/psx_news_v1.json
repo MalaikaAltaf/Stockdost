@@ -1,0 +1,36 @@
+{
+  "dataset_version": "psx_news_v1.0",
+  "mode": "fixture",
+  "news": [
+    {
+      "external_id": "psx-news-001",
+      "source": "PSX Announcements",
+      "published_at": "2026-12-18T08:30:00Z",
+      "title": "HBL reports strong quarterly profit growth and declares cash dividend",
+      "summary": "Habib Bank Limited posted a 14% YoY earnings increase driven by net interest income.",
+      "source_url": "https://dps.psx.com.pk/announcements/hbl-q4",
+      "major_flag": true,
+      "symbols": ["HBL"]
+    },
+    {
+      "external_id": "psx-news-002",
+      "source": "Business Recorder",
+      "published_at": "2026-12-18T09:15:00Z",
+      "title": "OGDC and PPL slip slightly amid global crude oil volatility",
+      "summary": "Exploration stocks edged lower as international Brent crude dipped 1.8% overnight.",
+      "source_url": "https://www.brecorder.com/news/ogdc-ppl-oil",
+      "major_flag": false,
+      "symbols": ["OGDC", "PPL"]
+    },
+    {
+      "external_id": "psx-news-003",
+      "source": "Dawn Business",
+      "published_at": "2026-12-18T09:45:00Z",
+      "title": "SBP keeps policy rate steady; banking and fertilizer sectors remain stable",
+      "summary": "State Bank of Pakistan maintained its benchmark policy rate citing easing core inflation.",
+      "source_url": "https://www.dawn.com/news/sbp-policy-rate",
+      "major_flag": true,
+      "symbols": ["HBL", "MCB", "ENGRO", "FFC"]
+    }
+  ]
+}
