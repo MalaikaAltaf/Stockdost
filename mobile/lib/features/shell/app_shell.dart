@@ -97,34 +97,3 @@ class AppShell extends ConsumerWidget {
     );
   }
 }
-
-class _MilestonePlaceholderTab extends StatelessWidget {
-  final String title;
-  final String subtitle;
-
-  const _MilestonePlaceholderTab({required this.title, required this.subtitle});
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(AppSpacing.lg),
-        child: Card(
-          child: Padding(
-            padding: const EdgeInsets.all(AppSpacing.lg),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                const Icon(Icons.layers_outlined, size: 36, color: AppColors.teal),
-                const SizedBox(height: AppSpacing.sm),
-                Text(title, style: AppTypography.h3),
-                const SizedBox(height: AppSpacing.xs),
-                Text(subtitle, style: AppTypography.bodySmall, textAlign: TextAlign.center),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
